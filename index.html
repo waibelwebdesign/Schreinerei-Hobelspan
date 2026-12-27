@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schreinerei Hobelspan Demo</title>
+<meta name="description" content="Demo-Webseite einer erfundenen Schreinerei im Rheintal, gestaltet von Nicolas Waibel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a28);--ink:light-dark(#14253a,#eef3f8);--soft:light-dark(#f7dfb0,#22344a);--blue:#174a7c;--deep:#0f3358;--wood:#f2c777;--red:#c92a1e;--line:light-dark(#c9d2dc,#3a4d63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:22px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,88px) max(16px,calc((100vw - 1200px)/2),5vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--red);color:#fff;font:600 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#a81f15}
+:focus-visible{outline:3px solid var(--wood);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--wood);color:#14253a;font-size:14px;text-align:center;padding:7px 16px}
+.demo p{max-width:none}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:8px max(16px,calc((100vw - 1200px)/2),5vw)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;margin-right:auto;min-height:44px}
+nav{display:flex;gap:22px}
+nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:16px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#menu{display:none;min-height:44px;padding:0 14px;background:none;border:2px solid #fff;border-radius:6px;color:#fff;font:600 16px Archivo,Arial,sans-serif}
+@media(max-width:680px){.logo{flex:1 1 0;font-size:18px;line-height:1.1}#menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:0}nav.open{display:flex}}
+.hero{background:var(--blue);color:#fff}
+.hero .txt{padding:clamp(32px,5vw,60px) max(16px,calc((100vw - 1200px)/2),5vw) clamp(24px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.hero .act{display:grid;gap:18px;justify-items:start}
+.hero svg{display:block;width:100%;height:clamp(250px,40vw,470px)}
+@media(max-width:680px){.hero .txt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="demo"><p>Demo-Webseite von Nicolas Waibel. Betrieb, Adresse und Angaben sind erfunden.</p></div>
+<header>
+  <a class="logo" href="#start"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3a14 14 0 1 0 14 14c0-6-4-10-9-10s-9 4-9 9 3 7 6 7 5-2 5-5" fill="none" stroke="#f2c777" stroke-width="4.5" stroke-linecap="round"/></svg>Schreinerei Hobelspan</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav"><a href="#leistungen">Leistungen</a><a href="#planer">Tischplaner</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+<section class="hero" id="start">
+  <div class="txt">
+    <h1>Möbel und Küchen aus Holz, im Rheintal gebaut</h1>
+    <div class="act"><p>Wir messen bei Ihnen zu Hause, bauen in unserer Werkstatt und montieren selbst.</p><a class="btn" href="#kontakt">Projekt besprechen</a></div>
+  </div>
+  <svg viewBox="0 0 1200 470" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Werkstatt mit Hobelbank, Werkzeugwand und Blick auf die Berge">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fc7e8"/><stop offset="1" stop-color="#fbe6bb"/></linearGradient>
+      <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f7d58f"/><stop offset="1" stop-color="#dfa652"/></linearGradient>
+      <clipPath id="win"><rect x="390" y="28" width="420" height="250"/></clipPath>
+    </defs>
+    <rect width="1200" height="470" fill="#1d5b96"/>
+    <path d="M390 28H810L1010 470H250Z" fill="#fff" opacity=".07"/>
+    <g clip-path="url(#win)">
+      <rect x="390" y="28" width="420" height="250" fill="url(#sky)"/>
+      <circle cx="710" cy="88" r="26" fill="#fff6dc"/>
+      <path d="M390 190l55-48 38 26 62-82 44 50 30-22 66 70 48-30 77 52v80H390z" fill="#7fa6c4"/>
+      <path d="M545 86l-20 27 14 8 9-10 12 14 12-9z" fill="#fff"/>
+      <path d="M390 216c80-34 150-30 220-8s130 12 200-14v90H390z" fill="#4d8a6a"/>
+      <path d="M390 246c120-26 270-20 420 2v40H390z" fill="#79ad62"/>
+      <path d="M560 278c30-22 70-22 110-40 24-10 50-8 140-6v8c-90-2-104 0-124 10-30 14-60 18-80 28z" fill="#cfe8f3"/>
+    </g>
+    <path d="M384 22H816V284H384ZM396 34V272H804V34Z" fill="#f2c777" fill-rule="evenodd"/>
+    <path d="M594 34h12v238h-12zM396 146h408v8H396z" fill="#f2c777"/>
+    <rect x="370" y="280" width="460" height="14" fill="#dfa652"/>
+    <!-- Werkzeugwand -->
+    <rect x="60" y="60" width="260" height="190" rx="4" fill="#dfa652"/><rect x="60" y="60" width="260" height="10" fill="#f7d58f"/>
+    <g><path d="M92 112l130 0 0 34z" fill="#e6edf3"/><path d="M92 112l130 34v-6L96 110z" fill="#a9b8c6"/><path d="M222 104h34q12 0 12 14v20q0 14-14 14h-32zM234 116v24h20v-24z" fill="#c92a1e" fill-rule="evenodd"/></g>
+    <g fill="#c92a1e"><rect x="100" y="172" width="12" height="32" rx="5"/><rect x="128" y="172" width="12" height="32" rx="5"/><rect x="156" y="172" width="12" height="32" rx="5"/></g>
+    <g fill="#e6edf3"><path d="M103 204h6v28l-6-5zM130 204h8v30l-8-5zM157 204h10v30l-10-5z"/></g>
+    <path d="M226 176h54v14h-54zM249 190h9v46h-9z" fill="#14253a"/><path d="M249 200h9v36h-9z" fill="#f7d58f"/>
+    <!-- Bretter -->
+    <g><path d="M905 410L935 40h34l-14 370z" fill="#dfa652"/><path d="M960 410l22-340h38l-8 340z" fill="#f2c777"/><path d="M1016 410l14-300h30l2 300z" fill="#b9793a"/><path d="M1066 410V84h36l8 326z" fill="#f7d58f"/><path d="M1080 90c4 90-6 200 6 316M994 80c-6 100-2 220-14 326" stroke="#dfa652" stroke-width="3" fill="none"/></g>
+    <!-- Boden -->
+    <rect y="400" width="1200" height="70" fill="#0f3358"/><path d="M170 440H1000l40 30H130z" fill="#0a2542"/>
+    <!-- Hobelbank -->
+    <path d="M250 336h44v112h-44zM846 336h44v112h-44z" fill="#b9793a"/><path d="M250 336h14v112h-14zM846 336h14v112h-14z" fill="#dfa652"/>
+    <rect x="280" y="388" width="580" height="20" fill="#b9793a"/>
+    <rect x="190" y="310" width="760" height="34" rx="3" fill="url(#top)"/><rect x="190" y="334" width="760" height="10" fill="#b9793a"/>
+    <path d="M210 322c160-8 260 8 420 0s200 6 300-2" stroke="#c98d40" stroke-width="2" fill="none"/>
+    <!-- Hobel -->
+    <path d="M470 310v-26q0-8 10-8h170q30 0 34 34z" fill="#c92a1e"/><path d="M470 310v-10h212l2 10z" fill="#8f1a11"/>
+    <path d="M500 278c-6-26 4-44 22-44 14 0 10 14 6 20-6 10 0 16 2 24z" fill="#14253a"/><path d="M572 278l-18-46h16l24 46z" fill="#e6edf3"/><circle cx="642" cy="262" r="14" fill="#14253a"/>
+    <!-- Späne -->
+    <g fill="none" stroke-width="9" stroke-linecap="round"><path d="M590 256c10-44 54-40 50-12-4 20-28 14-24 0" stroke="#f7d58f"/><path d="M730 302c-4-30 40-32 38-8-2 16-22 12-18 0" stroke="#f7d58f"/><path d="M800 302c6-24 36-18 30 0" stroke="#dfa652"/><path d="M400 440c-2-26 34-28 32-6-2 12-18 10-14-2M690 446c4-24 34-18 28 0" stroke="#f2c777"/></g>
+    <rect x="330" y="300" width="96" height="10" fill="#c92a1e"/><path d="M426 300l20 5-20 5z" fill="#f7d58f"/><path d="M439 303l7 2-7 2z" fill="#14253a"/>
+  </svg>
+</section>
+
+<style>
+#leistungen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px}
+#lei{display:grid;gap:0}
+#lei article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:22px;align-items:center;padding:22px 0;border-bottom:2px solid var(--line)}
+#lei article:first-child{padding-top:0}#lei article:last-child{border:0;padding-bottom:0}
+#lei svg{width:84px;height:84px;background:var(--wood);border-radius:6px}
+#lei p{margin-top:6px}
+@media(max-width:800px){#leistungen{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leistungen">
+  <div><h2>Was wir für Sie bauen</h2><p style="margin-top:16px">Vom einzelnen Regal bis zur ganzen Küche. Alles wird nach Mass gefertigt.</p></div>
+  <div id="lei"></div>
+</section>
+
+<style>
+#planer{background:var(--soft)}
+.plan{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 56px;margin-top:28px;align-items:center}
+#tisch{width:100%;display:block;background:var(--blue);border-radius:8px}
+fieldset{border:0;padding:0;margin:0 0 22px}legend,.plan label.l{font-weight:600;padding:0;margin-bottom:8px;display:block}
+.opt{display:flex;flex-wrap:wrap;gap:8px}
+.opt button{min-height:46px;padding:8px 14px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);font:600 16px Archivo,Arial,sans-serif;display:flex;align-items:center;gap:8px;cursor:pointer}
+.opt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.opt i{width:18px;height:18px;border-radius:50%;border:1px solid #14253a}
+input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0}
+#fazit{font-weight:600;margin-bottom:18px}
+@media(max-width:800px){.plan{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="planer">
+  <h2>Planen Sie Ihren Tisch</h2>
+  <p style="margin-top:12px">Wählen Sie Holz, Länge und Beine. Wir melden uns mit einem Vorschlag.</p>
+  <div class="plan">
+    <svg id="tisch" viewBox="0 0 700 400" role="img" aria-label="Vorschau des Tisches"></svg>
+    <div>
+      <fieldset><legend>Holz</legend><div class="opt" id="holz"></div></fieldset>
+      <fieldset><legend>Beine</legend><div class="opt" id="beine"></div></fieldset>
+      <label class="l" for="laenge">Länge: <span id="lw">200</span> cm</label>
+      <input type="range" id="laenge" min="140" max="280" step="10" value="200">
+      <p id="fazit" aria-live="polite"></p>
+      <button class="btn" id="uebernehmen">Diesen Tisch anfragen</button>
+    </div>
+  </div>
+</section>
+
+<style>
+#ablauf{background:var(--deep);color:#fff}
+#ablauf ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+#ablauf li{border-top:8px solid var(--wood);padding-top:16px}#ablauf li p{margin-top:8px}
+#ablauf li:last-child{border-color:#ff6a5c}
+@media(max-width:800px){#ablauf ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){#ablauf ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ablauf">
+  <h2>So läuft Ihr Projekt ab</h2>
+  <ol>
+    <li><h3>Besuch</h3><p>Wir kommen vorbei, messen aus und hören zu.</p></li>
+    <li><h3>Offerte</h3><p>Sie erhalten eine Zeichnung und einen festen Preis.</p></li>
+    <li><h3>Werkstatt</h3><p>Wir bauen Ihr Stück. Sie dürfen gerne zuschauen.</p></li>
+    <li><h3>Montage</h3><p>Wir liefern, montieren und räumen auf.</p></li>
+  </ol>
+</section>
+
+<style>
+#kontakt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px 64px}
+#kontakt address{font-style:normal;margin:20px 0 28px}
+.tel{font-size:clamp(26px,3.4vw,36px);font-weight:800;text-decoration:none;display:inline-block;margin:6px 0}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;margin:10px 0 0}dt{font-weight:600}dd{margin:0}
+form{display:grid;gap:16px;align-content:start}
+form label{display:grid;gap:6px;font-weight:600}
+form input,form textarea{width:100%;min-height:48px;padding:11px 13px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:17px Archivo,Arial,sans-serif}
+form input:focus,form textarea:focus{border-color:var(--red);outline:0}
+#ok{font-weight:600}
+footer{background:var(--blue);color:#fff;padding:26px max(16px,calc((100vw - 1200px)/2),5vw);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px}
+@media(max-width:800px){#kontakt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kontakt">
+  <div>
+    <h2>Reden wir über Ihr Projekt</h2>
+    <address>Schreinerei Hobelspan<br>Musterstrasse 12, Musterdorf im Rheintal<br><a class="tel" href="tel:+41715550000">071 555 00 00</a><br>info@hobelspan.example</address>
+    <h3>Öffnungszeiten</h3>
+    <dl><dt>Montag bis Freitag</dt><dd>7.30–12.00, 13.15–17.30</dd><dt>Samstag</dt><dd>nach Vereinbarung</dd><dt>Sonntag</dt><dd>geschlossen</dd></dl>
+  </div>
+  <form id="form">
+    <label>Name<input id="f-name" autocomplete="name" required></label>
+    <label>Telefon oder E-Mail<input id="f-kontakt" required></label>
+    <label>Was dürfen wir bauen?<textarea id="f-text" rows="5" required></textarea></label>
+    <button class="btn">Anfrage senden</button>
+    <p id="ok" role="status"></p>
+  </form>
+</section>
+<footer><span>Schreinerei Hobelspan, ein erfundener Betrieb</span><span>Gestaltet von Nicolas Waibel</span></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const L=[
+ ['Küchen','Fronten, Schränke und Abdeckungen, passend zu Ihrem Raum und Ihren Geräten.','<path d="M12 14h60v20H12z" fill="#174a7c"/><path d="M32 14v20M52 14v20" stroke="#f2c777" stroke-width="2"/><path d="M8 46h68v6H8z" fill="#14253a"/><path d="M12 52h60v22H12z" fill="#174a7c"/><path d="M42 52v22" stroke="#f2c777" stroke-width="2"/><path d="M37 58v8M47 58v8" stroke="#fff" stroke-width="3"/>'],
+ ['Möbel nach Mass','Tische, Betten und Einbauschränke, auch für schräge Wände und Nischen.','<path d="M16 10h52v62H16z" fill="#174a7c"/><path d="M21 15h42v14H21zM21 33h42v14H21z" fill="#fff"/><path d="M26 17h5v12h-5zM33 20h5v9h-5zM48 37h10v10H48z" fill="#c92a1e"/><path d="M36 60h12" stroke="#fff" stroke-width="3"/><path d="M20 72h6v5h-6zM58 72h6v5h-6z" fill="#14253a"/>'],
+ ['Türen und Böden','Zimmertüren, Haustüren und Parkett, inklusive Ausbau der alten Teile.','<path d="M24 8h36v60H24z" fill="#174a7c"/><path d="M30 14h24v20H30zM30 40h24v22H30z" fill="#2c6aa6"/><circle cx="54" cy="38" r="3.5" fill="#fff"/><path d="M6 68h72v9H6z" fill="#14253a"/>'],
+ ['Reparaturen','Klemmende Schubladen, lose Scharniere, zerkratzte Flächen. Oft lohnt sich das Flicken.','<path d="M14 18h40v16H14z" fill="#14253a"/><path d="M54 20l14-4v20l-14-4z" fill="#14253a"/><path d="M29 34h11v42H29z" fill="#c92a1e"/><path d="M56 52h18v6H56zM63 58h4v18h-4z" fill="#174a7c"/>']
+];
+$('lei').innerHTML=L.map(([t,p,s])=>`<article><svg viewBox="0 0 84 84" aria-hidden="true">${s}</svg><div><h3>${t}</h3><p>${p}</p></div></article>`).join('');
+
+const H={Eiche:['#d9a862','#b27f3d'],Nussbaum:['#8a5a3a','#5f3a22'],Esche:['#f3dfb8','#cfb27c'],Kirsche:['#c9774a','#99502b']};
+const B=['Gerade','Schräg','Stahl'];
+const st={h:'Eiche',b:'Gerade'};
+const draw=()=>{
+ const l=+$('laenge').value,w=l*2,x=350-w/2,r=x+w,[a,d]=H[st.h];
+ const leg=(p,s)=>st.b==='Gerade'?`<path d="M${p} 190h26v140h-26z" fill="${a}"/><path d="M${p+(s>0?18:0)} 190h8v140h-8z" fill="${d}"/>`
+  :st.b==='Schräg'?`<path d="M${p} 190h30l${-s*34-7} 140h-16z" fill="${d}"/>`
+  :`<path d="M${p-(s>0?0:44)} 190h70v140h-70zm9 9v122h52v-122z" fill="#14253a" fill-rule="evenodd"/>`;
+ let g='';for(let i=0;i<4;i++)g+=`<path d="M${x+20} ${150+i*6}q${w/4} ${i%2?7:-6} ${w/2} 0t${w/2-40} 0" stroke="${d}" stroke-width="1.5" fill="none" opacity=".6"/>`;
+ $('tisch').innerHTML=`<path d="M0 316h700v84H0z" fill="#0f3358"/><ellipse cx="350" cy="334" rx="${w/2}" ry="16" fill="#0a2542"/>`
+ +leg(x+34,1)+leg(r-60,-1)
+ +`<path d="M${x+22} 142h${w-44}L${r} 176H${x}z" fill="${a}"/>${g}<path d="M${x} 176h${w}v16H${x}z" fill="${d}"/>`
+ +`<path d="M298 142h70l6-10h-82z" fill="#fff"/><path d="M333 132c-4-30-26-34-30-54M333 132c2-34 18-40 32-52M333 132V70" stroke="#79ad62" stroke-width="5" fill="none"/><circle cx="302" cy="74" r="12" fill="#ff6a5c"/><circle cx="367" cy="76" r="12" fill="#f2c777"/><circle cx="333" cy="62" r="14" fill="#fff"/>`
+ +`<path d="M${x} 362h${w}M${x} 352v20M${r} 352v20" stroke="#fff" stroke-width="3"/><rect x="298" y="346" width="104" height="32" fill="#0f3358"/><text x="350" y="370" text-anchor="middle" fill="#fff" font-size="24" font-weight="800" font-family="Archivo,Arial">${l} cm</text>`;
+ $('lw').textContent=l;
+ $('fazit').textContent=`${st.h}, ${l} cm, Beine: ${st.b.toLowerCase()}. Platz für etwa ${Math.floor(l/60)*2+(l>=160?2:0)} Personen.`;
+ $('holz').innerHTML=Object.keys(H).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===st.h}"><i style="background:${H[k][0]}"></i>${k}</button>`).join('');
+ $('beine').innerHTML=B.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===st.b}">${k}</button>`).join('');
+};
+for(const [id,p] of [['holz','h'],['beine','b']])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[p]=b.dataset.k;draw();$(id).querySelector(`[data-k="${st[p]}"]`).focus()});
+$('laenge').addEventListener('input',draw);draw();
+$('uebernehmen').addEventListener('click',()=>{const t=$('f-text');t.value=`Ich interessiere mich für einen Tisch: ${st.h}, ${$('laenge').value} cm lang, Beine: ${st.b.toLowerCase()}.`;t.dispatchEvent(new Event('input',{bubbles:true}));$('kontakt').scrollIntoView();$('f-name').focus({preventScroll:true})});
+$('menu').addEventListener('click',()=>{const o=$('nav').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)});
+$('nav').addEventListener('click',()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)});
+$('form').addEventListener('submit',e=>{e.preventDefault();e.target.reset();$('ok').textContent='Das Formular funktioniert. In dieser Demo wird nichts verschickt.'});
+}
+</script>
+</body>
+</html>
